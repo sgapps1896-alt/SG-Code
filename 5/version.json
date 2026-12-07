@@ -1,6 +1,10 @@
 {
- "latest_version_code": 57,          // newest build on Google Play
- "latest_version_name": "1.54",      // shown in the dialog
- "min_version_code": 54,             // builds older than this MUST update (blocking dialog)
- "message": "Bug fixes and new sticker packs."   // optional
+ "latest_version_code": 57,
+ "latest_version_name": "1.54",
+ "min_version_code": 54,
+ "message": "Bug fixes and new sticker packs."
+ "show_trending_card": true,
+ "trending_title": "Trending Sticker Apps",
+ "trending_subtitle": "Christmas and New Year Celebration",
+ "trending_package": "com.sgapps.tvk_shorts"
 }
