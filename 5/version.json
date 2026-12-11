@@ -1,5 +1,5 @@
 {
- "show_trending_card": true,
+ "show_trending_card": false,
  "trending_title": "Trending Sticker Apps",
  "trending_subtitle": "Christmas and New Year Celebration",
  "trending_package": "com.sgapps.tvk_shorts"
